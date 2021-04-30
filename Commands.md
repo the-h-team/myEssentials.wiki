@@ -69,7 +69,7 @@
 
 ## Time/World
 **/day** - `Change the time of day to 0 ticks`
-- usage: '/day <...morning,noon,afternoon>`
+- usage: `/day <...morning,noon,afternoon>`
 - permission: 'mess.staff.day'
 
 **/night** - `Change the time of day to 18000 ticks`
@@ -130,7 +130,7 @@
 - permission: 'mess.staff.help'
 
 **/invsee** - `Live view another player's inventory`
-- usage: `/invsee <playerName>'
+- usage: `/invsee <playerName>`
 - permission: 'mess.staff.invsee'
 
 **/item** - `Give yourself an item of specification.`
